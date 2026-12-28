@@ -90,3 +90,41 @@ Error responses: `{ "status": "error", "message": "...", "errors": [{ "field", "
 ## Production notes
 Set a long random `JWT_SECRET`, change the admin password, set `NODE_ENV=production`,
 `AUTH_RATE_LIMIT=10`, use HTTPS, and run `npm run build` in `frontend` to serve the static `dist/` folder.
+
+---
+
+---
+
+## Application Screenshots
+
+### 1. Home Page
+
+![Home Page](homepage.png)
+
+### 2. Student Registration
+
+![Student Registration](student-registration.png)
+
+### 3. Student Dashboard
+
+![Student Dashboard](student-dashboard.png)
+
+### 4. View Student (Admin)
+
+![View Student Admin](view-student-admin.png)
+
+### 5. Edit Student Information
+
+![Edit Student Information](edit-student-information.png)
+
+### 6. Eligible Drives
+
+![Eligible Drives](eligible-drives.png)
+
+### 7. All Drives
+
+![All Drives](all-drives.png)
+
+### 8. Admin Dashboard
+
+![Admin Dashboard](admin-dashboard.png)
